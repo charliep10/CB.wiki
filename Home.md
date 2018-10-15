@@ -1,0 +1,1 @@
+A place to store SQL queries I've written for work
